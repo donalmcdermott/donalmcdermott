@@ -220,8 +220,8 @@
                 </div>
                 <div class="pl-2 md:pl-4 mt-2 text-gray-400 border-l-2 border-gray-700">
                     <div class="pl-3 md:pl-4 mb-4">
-                        <span class="text-white font-bold">[ Founder ]</span> <span class="text-termCyan">@ <a href="https://cashew.ie" target="_blank" class="text-termCyan hover:underline">Cashew</a></span><br>
-                        Built and led a team developing an AI-powered contact memory app. Pitched at Patch Accelerator Demo Day to 300+ attendees.
+                        <span class="text-white font-bold">[ Founder ]</span> <span class="text-termCyan">@ <a href="https://mamo.care" target="_blank" class="text-termCyan hover:underline">Mamó</a></span><br>
+                        Founded Mamó, an AI companion app for nervous system desensitization based on Dr. Howard Schubiner's framework. Live at mamo.care.
                     </div>
                     <div class="pl-3 md:pl-4 mb-4">
                         <span class="text-white font-bold">[ Software Engineer Intern ]</span> <span class="text-termCyan">@ Ericsson</span><br>
@@ -326,6 +326,13 @@
             </div>
             
             <div class="p-4 md:p-6 grid grid-cols-2 md:grid-cols-3 gap-6 md:gap-8 overflow-y-auto">
+                <!-- Mamó -->
+                <div class="flex flex-col items-center group cursor-pointer text-center" onclick="openProject('mamo')">
+                    <i class="fas fa-heart text-4xl md:text-5xl text-[#e07856] mb-2 group-hover:scale-110 transition-transform"></i>
+                    <span class="text-[11px] md:text-sm text-white font-medium">Mamó</span>
+                    <span class="text-[10px] md:text-xs text-gray-500 font-mono mt-1">AI / Health App</span>
+                </div>
+
                 <!-- Cashew -->
                 <div class="flex flex-col items-center group cursor-pointer text-center" onclick="openProject('cashew')">
                     <i class="fas fa-brain text-4xl md:text-5xl text-purple-400 mb-2 group-hover:scale-110 transition-transform"></i>
@@ -561,6 +568,12 @@
 
         // Project Data & Viewer Logic
         const projectData = {
+            'mamo': {
+                title: 'Mamó',
+                tech: 'AI / Health / Web App',
+                desc: 'An AI companion that helps people retrain their nervous system through brain retraining and desensitization techniques, based on Dr. Howard Schubiner\'s framework. Founded and built by Dónal, live at mamo.care.',
+                img: 'https://images.unsplash.com/photo-1506126613408-eca07ce68773?q=80&w=600&auto=format&fit=crop'
+            },
             'cashew': {
                 title: 'Cashew App',
                 tech: 'AI / Mobile App / Startup',
